@@ -61,6 +61,14 @@ const projectionsData = {
             horaire: "20:30",
             lien: "https://cinematihanok.bzh/Evenement/1071/lodyssee-nordique-reprendre-la-route"
         },
+        {
+            region: "bretagne",
+            lieu: "Tiers Lieu Moustik Utopique",
+            ville: "Séné",
+            date: "30/01/2027",
+            horaire: "16:00",
+            lien: "https://moustikutopique-paheko.kaz.bzh/"
+        },
                 {
             region: "bretagne",
             lieu: "Cinéma Arvor",
@@ -100,6 +108,14 @@ const projectionsData = {
             date: "du 02 au 04/04/2027",
             horaire: "[Horaire à définir]",
             lien: "https://velosons.rouelibre.net/"
+        },
+           {
+            region: "bourgogne",
+            lieu: "Cinéma Mégarama Beaux-Arts",
+            ville: "Besançon",
+            date: "15/01/2027",
+            horaire: "20:30",
+            lien: "https://beaux-arts.megarama.fr/#home"
         }
         // PAS DE VIRGULE AU DERNIER
     ],
