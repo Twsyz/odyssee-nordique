@@ -53,14 +53,7 @@ const projectionsData = {
         //     lien: "https://family-cinema.com/"
         // },  
         
-         {
-            region: "bretagne",
-            lieu: "Cinéma Ti Hanok",
-            ville: "Auray",
-            date: "04/12/2026",
-            horaire: "20:30",
-            lien: "https://cinematihanok.bzh/Evenement/1071/lodyssee-nordique-reprendre-la-route"
-        },
+         
         {
             region: "bretagne",
             lieu: "Tiers Lieu Moustik Utopique",
@@ -263,6 +256,11 @@ const projectionsData = {
             lieu: "Cinéville Savenay",
             ville: "Savenay / Loire-Atlantique (44)",
             date: "19/11/2026"
+        },
+        {
+            lieu: "Cinéma Ti Hanok",
+            ville: "Auray / Morbihan (56)",
+            date: "04/12/2026"
         }
     
     // PAS DE VIRGULE AU DERNIER
