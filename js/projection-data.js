@@ -86,21 +86,22 @@ const projectionsData = {
             horaire: "20:15",
             lien: "https://www.lezola.com/"
         },
-        {
-            region: "auvergne",
-            lieu: "Ciné Meyzieu",
-            ville: "Meyzieu",
-            date: "05/02/2027",
-            horaire: "20:00",
-            lien: "https://www.cinemeyzieu.fr/#home"
-        },
+       
         {
             region: "auvergne",
             lieu: "Cinéma Fellini",
             ville: "Villefontaine",
-            date: "06/02/2027",
+            date: "05/02/2027",
             horaire: "20:00",
             lien: "https://www.cinefellini.fr/#home"
+        },
+        {
+            region: "auvergne",
+            lieu: "Ciné Meyzieu",
+            ville: "Meyzieu",
+            date: "06/02/2027",
+            horaire: "20:00",
+            lien: "https://www.cinemeyzieu.fr/#home"
         },
          {
             region: "auvergne",
