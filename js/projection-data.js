@@ -70,14 +70,7 @@ const projectionsData = {
             horaire: "19:15",
             lien: "https://www.cinema-arvor.fr/"
         },
-        {
-            region: "auvergne",
-            lieu: "Cinéma Le Colisée",
-            ville: "Saint-Galmier",
-            date: "12/12/2026",
-            horaire: "17:30",
-            lien: "https://www.lecolisee-saint-galmier.fr/#/"
-        },
+    
          {
             region: "auvergne",
             lieu: "Cinéma Le Zola",
@@ -262,6 +255,11 @@ const projectionsData = {
             lieu: "Cinéma Ti Hanok",
             ville: "Auray / Morbihan (56)",
             date: "04/12/2026"
+        },
+         {
+            lieu: "Cinéma Le Colisée",
+            ville: "Saint-Galmier / Loire (42)",
+            date: "12/12/2026"
         }
     
     // PAS DE VIRGULE AU DERNIER
