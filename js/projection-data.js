@@ -96,6 +96,14 @@ const projectionsData = {
             horaire: "20:00",
             lien: "https://www.cinemeyzieu.fr/#home"
         },
+        {
+            region: "auvergne",
+            lieu: "Ciné Pilat",
+            ville: "Pélussin",
+            date: "07/03/2027",
+            horaire: "16:00",
+            lien: "https://www.culture-pilatrhodanien.fr/cinepilat"
+        },
          {
             region: "auvergne",
             lieu: "Festival Curieux Voyageurs",
