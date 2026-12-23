@@ -39,7 +39,7 @@ const projectionsData = {
             lieu: "Festival Envie de Demain - Cinéma Vaillant",
             ville: "Vertou",
             date: "13/03/2027",
-            horaire: "17:00",
+            horaire: "20:00",
             lien: "https://www.icipourdemain.fr/fr/festival-envie-de-demain"
         },  
         
@@ -76,8 +76,8 @@ const projectionsData = {
             lieu: "Cinéma Le Zola",
             ville: "Villeurbanne",
             date: "11/01/2027",
-            horaire: "20:15",
-            lien: "https://www.lezola.com/"
+            horaire: "20:30",
+            lien: "https://www.ticketingcine.com/cine/JTYPIBYJ.html#movie_0SPHD"
         },
        
         {
